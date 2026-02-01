@@ -3,7 +3,7 @@
 Consultar o artigo: 
 
 ## Parametrizações Ollama
-ollama pull nomic-embed-text
+ollama pull nomic-embed-text   
 ollama pull llama3.2
 
 
